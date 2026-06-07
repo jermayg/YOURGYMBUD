@@ -1,0 +1,22 @@
+<select id="goal">
+  <option value="muscle">Build Muscle</option>
+  <option value="fatloss">Lose Fat</option>
+</select>
+
+<button onclick="recommend()">Get Workout</button>
+
+<div id="result"></div>
+
+<script>
+function recommend() {
+  const goal = document.getElementById("goal").value;
+
+  if (goal === "muscle") {
+    document.getElementById("result").innerHTML =
+      "Push/Pull/Legs: Bench Press, Squats, Deadlifts";
+  } else {
+    document.getElementById("result").innerHTML =
+      "Circuit Training: Burpees, Running, Bodyweight Squats";
+  }
+}
+</script>
